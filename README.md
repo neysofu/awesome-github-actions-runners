@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Checklane](#checklane)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,12 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Checklane
+
+[Checklane](https://checklane.sh/): fast, affordable CI for teams shipping with agents. Switch a job with `runs-on: checklane`.
+
+Pricing [here](https://checklane.sh/pricing). [Independent benchmark data](https://runnersbench.com/).
 
 ## Honorable mentions
 
