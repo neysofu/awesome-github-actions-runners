@@ -237,11 +237,9 @@ Notable features:
 
 ### Checklane
 
-[Checklane](https://checklane.sh/) runs GitHub Actions jobs on Linux x64 in Europe. Set `runs-on: checklane-2vcpu` to use the 2 vCPU runner at $0.002 per minute, billed by the second.
+[Checklane](https://checklane.sh/): fast, affordable CI for teams shipping with agents. Switch a job with `runs-on: checklane`.
 
-Pricing [here](https://checklane.sh/pricing).
-
-[Independent benchmark data](https://runnersbench.com/).
+Pricing [here](https://checklane.sh/pricing). [Independent benchmark data](https://runnersbench.com/).
 
 ## Honorable mentions
 
