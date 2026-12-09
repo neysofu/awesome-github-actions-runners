@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [InstaBox](#instabox)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,22 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### InstaBox
+
+[InstaBox](https://instabox.sh/docs/use-cases/ci) provides managed GitHub Actions runners on Linux Firecracker microVMs and Apple Silicon macOS machines, billed per second.
+
+Pricing [here](https://instabox.sh/docs/account/pricing).
+
+Notable features:
+
+- **1-line `runs-on` change** (`instabox-small` through `instabox-2xlarge` on Linux, `instabox-macos` and `instabox-macos-large` on macOS).
+- Fresh Ubuntu 24.04 Firecracker microVM per Linux job with root and Docker, billed per second at $0.034/hr ($0.00057/min) for 4 vCPU / 8 GiB (`instabox-medium`). Free plan supports `instabox-medium`.[^7a]
+- Apple Silicon macOS runners on all paid plans (Pro $20/mo includes $20 usage credit), billed per second with no 24-hour minimum: `instabox-macos` (6 vCPU, 8 GiB RAM, 180 GiB disk) at $0.04/min and `instabox-macos-large` (12 vCPU, 16 GiB RAM, 360 GiB disk) at $0.08/min.[^7a]
+- Preinstalled Xcode 26.6 and 27.2 with pre-warmed iPhone simulators (~8s boot).[^7a]
+- Supports starting jobs from pre-baked snapshots (`instabox-medium-snapshot-<name>`) for warm dependencies and caches.[^7a]
+
+[^7a]: https://instabox.sh/docs/use-cases/ci
 
 ## Honorable mentions
 
