@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [CI Router](#ci-router)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,19 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### CI Router
+
+[CI Router](https://ci-router.com/) runs Linux GitHub Actions jobs across several compute providers and picks a provider and machine size for each job. Your workflow and checks stay in GitHub Actions.
+
+Pricing [here](https://ci-router.com/pricing).
+
+Notable features:
+
+- **1-line change per job:** set `runs-on: ci-router` on the jobs you want to move.
+- Placement by cost and speed, with a default that balances both and modes that favor one.
+- Public benchmarks with job time and cost per provider on TypeScript and Rust builds: [ci-router.com/benchmarks](https://ci-router.com/benchmarks).
+- Paid plan with included compute credit. Linux only.
 
 ## Honorable mentions
 
