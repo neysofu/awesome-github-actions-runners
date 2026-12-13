@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [bead](#bead)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,27 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### bead
+
+[bead](https://bead.run/) runs each GitHub Actions job on a fresh Linux microVM that is deleted when the job ends.
+
+Pricing [here](https://bead.run/pricing).
+
+Notable features:
+
+- 1-line change: `runs-on: bead`. The labels `bead-small`, `bead`, `bead-large` and `bead-xlarge` give 2, 4, 8 and 16 vCPU with 4, 8, 16 and 32 GiB of RAM.[^bead-labels]
+- $0.0015 per vCPU-minute with RAM and disk included, billed per second with no per-job minimum. Paid from prepaid credit, with no plans or monthly fees.[^bead-pricing]
+- Hardware-accelerated KVM in jobs: steps can open `/dev/kvm` and start VMs with `-accel kvm`.[^bead-kvm]
+- Jobs of private repositories can start from a snapshot of a machine you prepared, with toolchains and caches already in place, using a `-snapshot-<name>` label.[^bead-snapshot]
+- Docker Engine with Buildx and Compose, and passwordless `sudo`.[^bead-labels]
+- Linux x64 only. Pull requests from forks of public repositories don't run on bead runners.[^bead-forks]
+
+[^bead-labels]: https://docs.bead.run/use-cases/ci-cd#labels
+[^bead-pricing]: https://bead.run/pricing
+[^bead-kvm]: https://docs.bead.run/sandbox/nested-kvm
+[^bead-snapshot]: https://docs.bead.run/use-cases/ci-cd#start-jobs-from-a-prepared-snapshot
+[^bead-forks]: https://docs.bead.run/use-cases/ci-cd#public-repositories
 
 ## Honorable mentions
 
