@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Groundbox](#groundbox)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,27 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Groundbox
+
+[Groundbox](https://groundbox.dev/ci-runners) offers managed GitHub Actions runners on Linux x86-64, Linux ARM64, macOS and Windows. Each job runs in a fresh VM that is deleted when the job ends. Switch a job with `runs-on: groundbox-4vcpu`.
+
+Pricing [here](https://groundbox.dev/pricing).
+
+Notable features:
+
+- **1-line change to the `runs-on` label**; `groundbox migrate` rewrites every workflow at once, including labels from other providers.[^gb-a]
+- Linux x86-64 in 2, 4, 8 and 16 vCPU sizes with 4 GB of memory per vCPU, billed per second.[^gb-b]
+- ARM64 Linux on Google Cloud Axion.[^gb-c] macOS 26 on Apple silicon with Xcode, in 6 and 12 vCPU sizes.[^gb-d] Windows Server 2025.[^gb-e]
+- On Linux x86-64, `actions/cache`, package mirrors and the Docker layer cache are served from the machine running the job, with no workflow change.
+- Free plan with 3,000 minutes a month and no card.[^gb-b]
+- [Independent benchmark data](https://runnersbench.com/).
+
+[^gb-a]: https://groundbox.dev/docs/ci/migrate
+[^gb-b]: https://groundbox.dev/docs/ci/labels
+[^gb-c]: https://groundbox.dev/docs/ci/arm64
+[^gb-d]: https://groundbox.dev/docs/ci/macos
+[^gb-e]: https://groundbox.dev/docs/ci/windows
 
 ## Honorable mentions
 
