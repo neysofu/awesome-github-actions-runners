@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [BlinkVM](#blinkvm)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,24 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### BlinkVM
+
+[BlinkVM](https://blinkvm.dev/) runs GitHub Actions CI jobs on fresh Linux VMs, billed per second with no minimum. Each job gets a new single-use VM that is deleted afterwards.
+
+Pricing [here](https://blinkvm.dev/pricing/).
+
+Notable features:
+
+- 1-line change: replace `runs-on: ubuntu-latest` with a BlinkVM label after installing the GitHub App. Jobs run on Ubuntu 26.04 with the tools of GitHub's `ubuntu-latest` image.[^blinkvm-runners]
+- Linux x64 from $0.002/min (`blink`, 2 vCPU) and Linux arm64 from $0.0016/min (`blink-arm64`, 2 vCPU), up to 16 vCPU. Billed per second of job time with no minimum; VM boot and teardown are not billed.[^blinkvm-pricing]
+- 100GB disk per job, and `/dev/kvm` on `blink` and the Linux x64 `-kvm` labels.[^blinkvm-runners]
+- Per-team cache for US jobs, with no workflow change.[^blinkvm-runners]
+- One-time $10 credit on the free plan; paid usage comes from prepaid credit.[^blinkvm-pricing]
+- Private and internal repositories only. Jobs from public repositories are refused.[^blinkvm-runners]
+
+[^blinkvm-runners]: https://blinkvm.dev/docs/concepts/runners/
+[^blinkvm-pricing]: https://blinkvm.dev/pricing/
 
 ## Honorable mentions
 
