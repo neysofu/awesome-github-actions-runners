@@ -206,9 +206,8 @@ Pricing [here](https://depot.dev/pricing).
 
 Notable features:
 
-- **Half the price** of hosted GitHub runners.
-- **3x faster** than hosted GitHub runners.[^5b]
-- Native build support for **macOS (M2)** and **ARM**.[^5c]
+- **Up to 3x faster** than hosted GitHub runners.[^5b]
+- Runners for Linux (Intel and **ARM**), **macOS** and **Windows**.[^5c]
 - **Unlimited cache storage**.
 - Per-second billing. No 1 minute minimum.
 - Bring your own GPU support.[^5d]
