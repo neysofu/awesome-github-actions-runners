@@ -165,18 +165,25 @@ Notable features:
 
 ### RunsOn
 
-[RunsOn](https://runs-on.com/) is a self-hosted, open-source GitHub Actions runner tool that runs on your own AWS account. It's **free for non-commercial usage**, and comes at a €300 flat yearly fee for commercial projects.
+[RunsOn](https://runs-on.com/) runs self-hosted GitHub Actions runners in your own AWS account: each job gets a fresh EC2 instance, terminated when the job ends. It's **free for non-commercial use**. Commercial use takes an annual license from €300/year, tiered by monthly runner launches, with **no per-minute fee**. You pay AWS directly for the compute.
 
-Pricing [here](https://runs-on.com/).
+Pricing [here](https://runs-on.com/pricing/).
 
 Notable features:
 
 - **1-line change to get faster and cheaper builds in most projects.**
-- Easy install with a CloudFormation template (video guide available).
-- Cheap, flat-rate pricing with an easy-to-use [pricing calculator](https://runs-on.com/calculator/) that you can use to calculate your spending.
-- ARM, GPU, and custom base image support.
-- Up to 256 vCPUs per runner, by far the most of any provider, and customizable disk sizes and instance types.
-- Although actively maintained and developed as of Feb. '24, it's built by just one developer ([Cyril Rohr](https://runs-on.com/about/)), so long-term maintenance is a concern. ⚠️
+- Installs in about 10 minutes with a CloudFormation stack or Terraform module, in any AWS region.[^runson-install]
+- **5–15x cheaper per minute** than GitHub-hosted Linux runners of the same size, on Spot instances.[^runson-pricing]
+- Linux x64 and **ARM**, **Windows** and **GPU** runners, with images that match GitHub's. Any EC2 instance type from 1 to 896 vCPUs, with custom disk sizes and images.[^runson-platforms]
+- Cache in an S3 bucket in your own account, **with no size cap**, for `actions/cache`, Docker and build tools.[^runson-cache]
+- Warm pools for faster starts, static IPs, sticky disks, and cost reports.
+- Used by 1,200+ companies running 5M+ jobs a day.[^runson-about]
+
+[^runson-install]: https://runs-on.com/quickstart/
+[^runson-pricing]: https://runs-on.com/pricing/#runners
+[^runson-platforms]: https://runs-on.com/docs/runners/platforms/
+[^runson-cache]: https://runs-on.com/docs/performance/caching/
+[^runson-about]: https://runs-on.com/
 
 ### Cirun
 
