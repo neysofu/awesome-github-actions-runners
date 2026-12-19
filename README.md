@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Kajiya](#kajiya)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,19 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Kajiya
+
+[Kajiya](https://kajiya.app) runs each GitHub Actions job in a fresh Linux x64 VM on its own servers in South Korea and Germany, sold as prepaid compute packs.
+
+Pricing [here](https://kajiya.app/pricing).
+
+Notable features:
+
+- **1-line change**: `runs-on: kajiya-2` (also `kajiya-4`, `kajiya-8`).
+- $0.0063 per vCPU-hour for every size (kajiya-2 is $0.00021 per minute), billed per started minute. No monthly plan or seat fees.
+- One fresh VM per job, destroyed afterwards; nothing is shared between jobs.
+- Linux x64 only, 2 GB RAM per vCPU. No macOS, Windows or arm64.
 
 ## Honorable mentions
 
