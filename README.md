@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [PC Place](#pc-place)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,23 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### PC Place
+
+[PC Place](https://pc.place/guides/github-actions-runners?utm_source=awesome-github-actions-runners&utm_campaign=ci) runs each GitHub Actions job on a fresh Linux virtual machine that is deleted when the job ends, billed by the minute.
+
+Pricing [here](https://pc.place/guides/github-actions-runners).
+
+Notable features:
+
+- 1-line change: install the PC Place Runners GitHub App on the repositories you choose, then replace `runs-on: ubuntu-latest` with `runs-on: pc-place-8gb`.[^pcplace-guide]
+- Four sizes: `pc-place-2gb` (1 vCPU), `pc-place-4gb` (2 vCPU), `pc-place-8gb` (2 vCPU, 8 GB) and `pc-place-16gb` (4 vCPU, 16 GB), from $0.00013/min; 2 vCPU/8 GB is $0.0005/min.[^pcplace-guide]
+- Each job gets a whole VM with its own kernel, Docker (Buildx, Compose) and passwordless sudo, registered as a GitHub just-in-time runner for one job in one repository.[^pcplace-docs]
+- Node.js 20/22/24, Python 3.12/3.13 and Go 1.24/1.25 already in the tool cache, so `setup-node`, `setup-python` and `setup-go` finish at once.[^pcplace-guide]
+- 50GB disk on `pc-place-8gb` (100GB on `pc-place-16gb`).[^pcplace-docs]
+
+[^pcplace-guide]: https://pc.place/guides/github-actions-runners
+[^pcplace-docs]: https://pc.place/docs/agents.md#github-actions-runners
 
 ## Honorable mentions
 
