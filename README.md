@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Homemade](#homemade)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,18 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Homemade
+
+[Homemade](https://www.homemade.dev/integrations/github-actions) runs each job in a fresh Ubuntu 24.04 VM and deletes it when the job ends. Install the GitHub App on an organization and set `runs-on` to a size label such as `homemade-tiny`.
+
+[Pricing](https://www.homemade.dev/pricing) and [runner setup](https://docs.homemade.dev/ci-runners).
+
+Notable features:
+
+- Docker, Buildx and Compose are preinstalled. Add setup steps for language runtimes such as Node.js and Python.
+- Supports GitHub Actions caches and Docker's `type=gha` cache.
+- Runtime is metered by the second, including startup. Concurrency depends on the team's plan.
 
 ## Honorable mentions
 
