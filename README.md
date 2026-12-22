@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Runner Relay](#runner-relay)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,23 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Runner Relay
+
+[Runner Relay](https://runnerrelay.com) offers managed Linux runners that an AI coding agent (Claude Code, Codex, Cursor) sets up by itself through an MCP server.
+
+Pricing [here](https://runnerrelay.com/pricing).
+
+Notable features:
+
+- **$0.0006/min for 2 vCPUs**, $0.0012 for 4 and $0.0024 for 8. Each job is rounded up to the minute.
+- Prepaid balance with a $10 minimum top-up, no subscription. $5 trial after saving a card.
+- Each job runs in a fresh virtual machine that is deleted when the job ends.
+- MCP server and a skill, so a coding agent can set up runners, change `runs-on`, top up and read usage.[^7a]
+- x86_64 Linux (Ubuntu 24.04) only: no macOS, Windows or Arm. 4 GiB of memory per 2 vCPUs, half of what GitHub's runners have.
+- GitHub organizations only. 12 concurrent jobs by default.
+
+[^7a]: https://runnerrelay.com/skill.md
 
 ## Honorable mentions
 
