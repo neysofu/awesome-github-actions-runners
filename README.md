@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [MacRunner CI](#macrunner-ci)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,19 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### MacRunner CI
+
+[MacRunner CI](https://macrunner.dev) provides hosted Apple silicon (arm64) macOS runners for GitHub Actions, hosted in Prague (EU), with a fresh isolated macOS VM per job.
+
+Pricing [here](https://macrunner.dev/#pricing) ($0.03/min pay-per-use, 100 free minutes without a credit card).
+
+Notable features:
+
+- **1-line migration** via `runs-on: macrunner` using the [MacRunner CI GitHub App](https://github.com/apps/macrunner-ci), for organizations and [personal accounts](https://github.com/apps/macrunner-ci-personal).
+- **52% cheaper** than GitHub's standard macOS runners ($0.03/min vs $0.062/min), with free queueing.
+- Fresh isolated macOS VM per job with Xcode, iOS simulator, and Homebrew preinstalled.
+- Built-in workflow checker (`/check`), REST API, and remote MCP server (`https://macrunner.dev/mcp`).
 
 ## Honorable mentions
 
