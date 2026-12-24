@@ -243,7 +243,7 @@ Pricing [here](https://macrunner.dev/#pricing) ($0.03/min pay-per-use, 100 free 
 
 Notable features:
 
-- **1-line migration** via `runs-on: macrunner` using the [MacRunner CI GitHub App](https://github.com/apps/macrunner-ci) (GitHub organizations).
+- **1-line migration** via `runs-on: macrunner` using the [MacRunner CI GitHub App](https://github.com/apps/macrunner-ci), for organizations and [personal accounts](https://github.com/apps/macrunner-ci-personal).
 - **52% cheaper** than GitHub's standard macOS runners ($0.03/min vs $0.062/min), with free queueing.
 - Fresh isolated macOS VM per job with Xcode, iOS simulator, and Homebrew preinstalled.
 - Built-in workflow checker (`/check`), REST API, and remote MCP server (`https://macrunner.dev/mcp`).
