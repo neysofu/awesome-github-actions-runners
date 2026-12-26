@@ -243,7 +243,7 @@ Pricing [here](https://runnerrelay.com/pricing).
 
 Notable features:
 
-- **$0.0006/min for 2 vCPUs**, $0.0012 for 4 and $0.0024 for 8. Each job is rounded up to the minute.
+- **$0.0012/min for 2 vCPUs**, $0.0024 for 4 and $0.0048 for 8. Each job is rounded up to the minute.
 - Prepaid balance with a $10 minimum top-up, no subscription. $5 trial after saving a card.
 - Each job runs in a fresh virtual machine that is deleted when the job ends.
 - MCP server and a skill, so a coding agent can set up runners, change `runs-on`, top up and read usage.[^7a]
