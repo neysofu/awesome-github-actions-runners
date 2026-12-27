@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [SolveLang](#solvelang)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,24 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### SolveLang
+
+[SolveLang](https://www.solve-lang.com/) provides fresh, single-job Linux runners for GitHub Actions metered **per second** (10-second minimum per job) instead of rounding every job up to a whole minute.
+
+Pricing [here](https://www.solve-lang.com/pricing/).
+
+Notable features:
+
+- **Per-second metering** from each job's GitHub start and finish timestamps (10-second minimum), eliminating whole-minute rounding waste on short jobs.[^solvelang-metering]
+- **Prepaid packs, no monthly commitment:** Standard 2-vCPU Linux at **$0.004/min** (5,000 minutes for $20; 25,000 for $100; 100,000 for $400), High-Power 16-vCPU from $80/1,000 min, and Premium 96-vCPU at $0.50/min; tax included, valid 12 months.[^solvelang-pricing]
+- **PR-label routing or 1-line `runs-on`:** test on one PR by adding the `solvelang` label, or switch permanently with `runs-on: [self-hosted, solvelang-runners-standard]`.[^solvelang-docs]
+- **Fresh single-job Linux VM** destroyed when the job finishes; Spot serves at 1x with optional guaranteed on-demand fallback at 2x (shown as a separate usage line).[^solvelang-docs]
+- **300 free Standard minutes** on first GitHub connect (no card required, valid 30 days), plus a free no-signup [CI Bill Check](https://www.solve-lang.com/ci-bill-check/) to measure rounding waste on public repos.[^solvelang-pricing]
+
+[^solvelang-metering]: https://www.solve-lang.com/ci-bill-check/
+[^solvelang-pricing]: https://www.solve-lang.com/pricing/
+[^solvelang-docs]: https://www.solve-lang.com/docs/runner-minutes/
 
 ## Honorable mentions
 
