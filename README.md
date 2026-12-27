@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [XenoBox](#xenobox)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,18 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### XenoBox
+
+[XenoBox](https://xenobox.dev) offers managed macOS runners on Apple silicon for GitHub Actions.
+
+Pricing [here](https://docs.xenobox.dev/reference/pricing).
+
+Notable features:
+
+- Change `runs-on` to `xenobox-macos-latest` for iOS, macOS, React Native, and Flutter jobs.
+- $0.03 per minute, billed by the second. Time spent waiting for a Mac is not billed.
+- For GitHub organizations only. A saved card is required and there is no free trial. The Macs are in South Korea.
 
 ## Honorable mentions
 
