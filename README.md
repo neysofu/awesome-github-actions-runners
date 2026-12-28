@@ -245,7 +245,8 @@ Notable features:
 
 - Change `runs-on` to `xenobox-macos-latest` for iOS, macOS, React Native, and Flutter jobs.
 - $0.03 per minute, billed by the second. Time spent waiting for a Mac is not billed.
-- For GitHub organizations only. A saved card is required and there is no free trial. The Macs are in South Korea.
+- Free trial with no card: 200 macOS minutes, once per GitHub organization, 30 days from the first job. One job at a time, up to 30 minutes per job, each rounded up to whole minutes. Adding a card ends the trial.
+- For GitHub organizations only. The Macs are in South Korea.
 
 ## Honorable mentions
 
