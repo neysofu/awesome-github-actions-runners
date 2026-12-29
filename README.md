@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [JobVM](#jobvm)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,27 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### JobVM
+
+[JobVM](https://jobvm.dev/) runs ephemeral self-hosted GitHub Actions runners in your own Google Cloud project (one fresh Compute Engine VM per job, no hosted control plane). It is **free for non-commercial use**, with a flat yearly license starting at €199/year per legal entity for commercial use.
+
+Pricing [here](https://jobvm.dev/pricing/).
+
+Notable features:
+
+- **1-line change** in workflows using dynamic labels for CPU, RAM, disk, architecture, spot mode, and isolation (e.g. `runs-on: jobvm/cpu=8/ram=32/spot=true`).[^jobvm-labels]
+- Runs entirely in **your own Google Cloud project** (scale-to-zero Cloud Run controller, Compute Engine VMs, and Cloud Storage cache); your code, logs, secrets, and caches stay in your project.[^jobvm-security]
+- **Spot VMs by default** with 120 s preemption notice, automatic fallback across machine families/zones/on-demand, and automatic re-run on preemption.[^jobvm-spot]
+- Native **Linux x86-64 and ARM64 (Google Axion N4A/C4A)** support, optional `isolation=strict` mode, and an open-source Terraform/OpenTofu module and CLI.[^jobvm-arm]
+- Flat yearly license (no per-minute fees) with a [cost calculator](https://jobvm.dev/calculator/) comparing GitHub-hosted vs GCP list prices.[^jobvm-pricing]
+- Google Cloud only today (Incus home lab in preview, AWS planned, no macOS runners); the controller container image is closed source. ⚠️
+
+[^jobvm-labels]: https://jobvm.dev/docs/labels/
+[^jobvm-security]: https://jobvm.dev/security/
+[^jobvm-spot]: https://jobvm.dev/guides/spot-vms-github-actions/
+[^jobvm-arm]: https://jobvm.dev/guides/arm64-runners-google-cloud/
+[^jobvm-pricing]: https://jobvm.dev/pricing/
 
 ## Honorable mentions
 
