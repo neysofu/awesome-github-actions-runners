@@ -18,6 +18,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Blacksmith](#blacksmith)
     - [Ubicloud](#ubicloud)
     - [RunsOn](#runson)
+    - [SuperCI](#superci)
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
@@ -177,6 +178,19 @@ Notable features:
 - ARM, GPU, and custom base image support.
 - Up to 256 vCPUs per runner, by far the most of any provider, and customizable disk sizes and instance types.
 - Although actively maintained and developed as of Feb. '24, it's built by just one developer ([Cyril Rohr](https://runs-on.com/about/)), so long-term maintenance is a concern. ⚠️
+
+### SuperCI
+
+[SuperCI](https://github.com/supercorp-ai/superci) is an MIT-licensed runner manager that routes GitHub Actions jobs to your own machines, AWS, Cloudflare or Modal. You pay infrastructure providers directly. SuperCI charges no license or per-job fee.
+
+[Pricing calculator](https://superci.dev/calculator).
+
+Notable features:
+
+- Set `runs-on: superci` to use the first available runner in your preferred order.
+- Use your own computers first and send overflow to the cloud.
+- Run macOS jobs in fresh VMs on an Apple silicon Mac you own.
+- The control plane requires your own cloud account. Routing to GitHub-hosted runners or third-party runner services also requires a separate routing job.
 
 ### Cirun
 
