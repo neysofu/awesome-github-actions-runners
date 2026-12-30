@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [Zipline](#zipline)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,31 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### Zipline
+
+[Zipline](https://zipline.fast/) runs GitHub Actions jobs on managed Linux x86-64 machines. The workflow stays on GitHub, only the `runs-on` line changes.
+
+Pricing [here](https://zipline.fast/pricing).
+
+Notable features:
+
+- **1-line change to get faster and cheaper builds in most projects.**[^zipline-1line]
+- $0.001 per vCPU-minute on every size, from 2 to 64 vCPU. Billed by the millisecond, with no minimum and no charge for queued time.[^zipline-billing]
+- **12,000 free vCPU-minutes per month**, which is 6,000 minutes on 2 vCPU.[^zipline-billing]
+- A job costs about 1/5 of what it does on GitHub-hosted runners, in Zipline's own test with the CI of Git, TypeScript, Prometheus and CPython.[^zipline-test]
+- 80GiB disk storage on 2 vCPU, up to 1,500GiB on 64 vCPU.[^zipline-sizes]
+- 500GiB free cache per organization, with the standard `actions/cache`.[^zipline-cache]
+- No limit on how many jobs run at once.[^zipline-machine]
+- No ARM, macOS, Windows or GPU runners.[^zipline-limits] ⚠️
+
+[^zipline-1line]: https://zipline.fast/docs/quickstart
+[^zipline-billing]: https://zipline.fast/docs/billing
+[^zipline-test]: https://zipline.fast/pricing
+[^zipline-sizes]: https://zipline.fast/docs/sizes
+[^zipline-cache]: https://zipline.fast/docs/cache
+[^zipline-machine]: https://zipline.fast/docs/machine
+[^zipline-limits]: https://zipline.fast/docs/quickstart
 
 ## Honorable mentions
 
