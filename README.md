@@ -21,6 +21,7 @@ GitHub Actions are pretty damn cool, but lord knows the official runners are slo
     - [Cirun](#cirun)
     - [Depot](#depot)
     - [Cirrus Runners](#cirrus-runners)
+    - [TestMu Embody](#testmu-embody)
   - [Honorable mentions](#honorable-mentions)
   - [Contributing to this list](#contributing-to-this-list)
 
@@ -233,6 +234,27 @@ Notable features:
 - SOC2 Type 1 compliant.
 
 [^6a]: https://cirrus-runners.app/blog/2025/01/07/announcing-m4-pro-availability-for-cirrus-runners/
+
+### TestMu Embody
+
+[TestMu Embody Runners](https://www.testmuai.com/embody/github-actions-runners/) are managed Linux and macOS runners for GitHub Actions from TestMu AI (formerly LambdaTest).
+
+Pricing [here](https://www.testmuai.com/embody/github-actions-runners/#pricing).
+
+Notable features:
+
+- 1-line change to move a job, or let the dashboard open the pull request for you.[^embody-setup]
+- $0.002/min for Linux x64 and $0.00125/min for Linux ARM (2 vCPUs each), and $0.04/min for macOS on M4.[^embody-pricing]
+- Linux x64 and ARM runners with 2 to 32 vCPUs, on Ubuntu 24.04 and 26.04.[^embody-labels]
+- macOS runners on Apple Silicon (M4 and M6).[^embody-labels]
+- Sticky disks that keep Xcode DerivedData and Swift packages between macOS jobs (paid plans).[^embody-pricing]
+- 600 free minutes in total (not per month), on 2 vCPU Linux x64 only, one job at a time.[^embody-limits]
+- GitHub organizations only, no Windows runners, and no Homebrew or `sudo` on macOS yet.[^embody-limits] ⚠️
+
+[^embody-setup]: https://www.testmuai.com/embody/github-actions-runners/#setup
+[^embody-pricing]: https://www.testmuai.com/embody/github-actions-runners/
+[^embody-labels]: https://embody-api.lambdatest.com/v1/github/labels
+[^embody-limits]: https://github.com/LambdaTest/embody#runner-limits
 
 ## Honorable mentions
 
